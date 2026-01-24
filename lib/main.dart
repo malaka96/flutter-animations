@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_animations/animations/implicit/animated_button.dart';
+import 'package:flutter_animations/animations/implicit/animated_opacity.dart';
+
 
 
 void main() {
@@ -13,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        body: AnimatedButtonDemo(),
+        body: AnimatedOpacityDemo(),
       ),
     );
   }
