@@ -31,7 +31,7 @@ class _AnimatedOpacityDemoState extends State<AnimatedOpacityDemo> {
             width: 100,
             height: 100,
             color: Colors.blue,
-          ),
+          ), // this also works for text, text widget instead of container
         ),
       ],
     );

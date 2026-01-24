@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_animations/animations/implicit/animated_opacity.dart';
+import 'package:flutter_animations/animations/implicit/animated_padding.dart';
 
 
 
@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        body: AnimatedOpacityDemo(),
+        body: AnimatedPaddingDemo(),
       ),
     );
   }
